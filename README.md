@@ -3,12 +3,12 @@
 # Hi, I'm Hatidani 👋
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00979D&center=true&vCenter=true&width=500&lines=CS+%26+Electronics+Major;Embedded+Systems+Enthusiast;Hardware+Meets+Software;IoT+%26+Automation+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00979D&center=true&vCenter=true&width=500&lines=CS+%26+Electronics+Graduate;Embedded+Systems+Enthusiast;Hardware+Meets+Software;IoT+%26+Automation+Builder" alt="Typing SVG" />
 </a>
 
 <br/>
 
-![Location](https://img.shields.io/badge/📍_Mahikeng,_South_Africa-555?style=flat-square)
+![Location](https://img.shields.io/badge/📍_eMalahleni,_South_Africa-555?style=flat-square)
 ![University](https://img.shields.io/badge/🎓_North--West_University-4B2E83?style=flat-square)
 ![Majors](https://img.shields.io/badge/Computer_Science_%26_Electronics-00979D?style=flat-square)
 
@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a university student passionate about **bridging the gap between software and physical hardware**. By combining both of my majors in my projects, I build smart, automated and connected systems.
+I'm a university graduate passionate about **bridging the gap between software and physical hardware**. By combining both of my majors in my projects, I build smart, automated and connected systems.
 
 - 🔭 **Currently focusing on:** programming microcontrollers (Arduino) and developing custom ICT devices with Raspberry Pi
 - 🌱 **Currently exploring:** AI at the edge with **TensorFlow** and **PyTorch**, and building interfaces with **Android development**
